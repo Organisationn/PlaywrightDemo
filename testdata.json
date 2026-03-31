@@ -1,0 +1,13 @@
+{
+    "username":"admin@email.com",
+    "password":"admin@123",
+    "name":"Mukesh",
+    "interests":["Java","PlayWright","Tanveer category"],
+    "gender":"Male",
+    "address":{
+        "area":"HSR",
+        "city":"Bangalore",
+        "pincode":556699
+    }
+
+}

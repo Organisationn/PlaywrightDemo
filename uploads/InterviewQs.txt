@@ -1,0 +1,37 @@
+How do you handle a critical bug found an hour before release?
+Tell me about yourself
+why did you leave last job
+
+1. Leadership & Team Management
+At this level, you aren't just testing; you're building teams and a "quality culture". 
+YouTube
+YouTube
+Conflict Resolution: How do you handle disagreements between your QA team and developers regarding bug severity or priorities?
+Performance Management: Describe a time you had to address an underperforming team member. What was your action plan?
+Mentorship: How do you support the professional development of your team to keep them updated on new tools?
+Hiring & Onboarding: If you were the first QA hire, how would you build a 90-day quality strategy from scratch? 
+Resume Worded
+Resume Worded
+ +4
+2. Strategy & Process (The "Shift-Left" Mentality)
+Interviewers want to see that you prevent bugs, not just find them.
+Risk-Based Testing: How do you prioritize testing efforts when a launch is imminent and resources are tight?
+Requirement Ambiguity: When requirements are vague and changing daily, how do you ensure effective testing?
+Process Improvement: Can you tell me about a time you identified a flaw in a quality process and implemented a fix?
+Test Data Management: What is your strategy for managing realistic and safe test data across environments? 
+Resume Worded
+Resume Worded
+ +3
+3. Automation Strategy & ROI
+Senior leads are expected to justify technical investments.
+Tool Selection: What criteria do you use to choose between tools like Selenium, Cypress, or Playwright?
+Flaky Tests: How do you prevent and eliminate flaky tests at scale in a CI/CD pipeline?
+ROI of Automation: How do you decide what to automate vs. keep manual, and how do you prove the return on investment to leadership? 
+Startup Jobs
+Startup Jobs
+ +2
+4. Metrics & Communication
+You must be able to translate "testing speak" into business value.
+Key Metrics: Beyond just bug counts, what actionable metrics (e.g., escaped defect rate, change failure rate) do you report to leadership?
+Stakeholder Management: How do you communicate the importance of QA to non-technical stakeholders who see it as a bottleneck?
+Escaped Defects: A client finds a major defect in production that QA missed. What is your immediate response and long-term prevention plan?
