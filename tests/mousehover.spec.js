@@ -1,6 +1,6 @@
 const {test,expect} = require('@playwright/test')
 
-test("Valid login with mouse hover",async function({page}){
+test("Valid login with mouse hover",async ({page}) =>{
     await page.goto("https://freelance-learn-automation.vercel.app/login")
     await page.getByPlaceholder("Enter Email").fill("admin@email.com")
     await page.getByPlaceholder("Enter Password").fill("admin@123")
