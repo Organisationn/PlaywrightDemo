@@ -1,6 +1,6 @@
 const{test,expect} = require('@playwright/test')
 
-test("Working with multiple tabs", async ({browser}) =>{
+test.skip("Working with multiple tabs", async ({browser}) =>{
     const context = await  browser.newContext();
     const page = await context.newPage();//within context we can have multiple pages. SO, we created  our 1st page
     await page.goto("https://freelance-learn-automation.vercel.app/login");

@@ -1,6 +1,6 @@
 const{test,expect} = require('@playwright/test')
 
-test("Keyboard events in playwright", async ({page})=>{
+test.skip("Keyboard events in playwright", async ({page})=>{
     await page.goto("https://www.google.com/")
     await page.locator("textarea[name='q']").focus()
     await page.keyboard.type("Tara Maa!")

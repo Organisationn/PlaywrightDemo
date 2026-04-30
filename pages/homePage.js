@@ -3,11 +3,9 @@ const { expect } = require("@playwright/test")
 class HomePage{
     constructor(page){
         this.page=page
-        // this.manageOption = '//span[normalize-space()="Manage"]'
-        this.manageOption = page.getByText('Manage',{exact:true})
-        this.menu = '//img[@alt="menu"]'
-        // this.logOutButton = '//button[normalize-space()="Sign out"]'
-        this.logOutButton = page.getByRole('button',{name:'Sign out'})
+        this.manageOption = this.page.getByText('Manage',{exact:true})
+        this.menu = this.page.locator('//img[@alt="menu"]')
+        this.logOutButton = this.page.getByRole('button',{name:'Sign out'})
     }
 
     async verifyManageOption(){
@@ -15,7 +13,7 @@ class HomePage{
     }
 
     async signOutFromApplication(){
-        await this.page.click(this.menu)
+        await this.menu.click()
         await this.logOutButton.click()
     }
 }

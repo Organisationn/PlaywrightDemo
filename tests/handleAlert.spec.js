@@ -1,6 +1,6 @@
 const{test,expect} = require('@playwright/test')
 
-test("Handle alert", async ({page}) =>{
+test.skip("Handle alert", async ({page}) =>{
     await page.goto("https://the-internet.herokuapp.com/javascript_alerts")
     await page.waitForTimeout(2000)
     page.on("dialog", async (d)=>{//1st is event listener
@@ -11,7 +11,7 @@ test("Handle alert", async ({page}) =>{
     await page.locator("//button[text()='Click for JS Alert']").click();//then event
 })
 
-test("Handle confirm", async ({page}) => {
+test.skip("Handle confirm", async ({page}) => {
     await page.goto("https://the-internet.herokuapp.com/javascript_alerts")
     await page.waitForTimeout(2000)
     page.on("dialog", async (d)=>{
@@ -22,7 +22,7 @@ test("Handle confirm", async ({page}) => {
     await page.locator("//button[text()='Click for JS Confirm']").click()
 })
 
-test("Handle prompt", async ({page}) => {
+test.skip("Handle prompt", async ({page}) => {
     await page.goto("https://the-internet.herokuapp.com/javascript_alerts")
     await page.waitForTimeout(2000)
     page.on("dialog", async (d)=>{

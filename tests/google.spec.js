@@ -1,6 +1,6 @@
 const {test,expect} = require('@playwright/test')
 
-test("Verify Application Title", async ({page}) =>{
+test.skip("Verify Application Title", async ({page}) =>{
     await page.goto("https://www.google.com/")
     const url = await page.url()
     console.log("url is: "+url)

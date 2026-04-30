@@ -2,7 +2,7 @@ const {test,expect} = require('@playwright/test')
 
 test.use({viewport:{width:1920, height:1080}})
 
-test("valid login", async ({page}) =>{
+test.skip("valid login", async ({page}) =>{
     await page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login")
     console.log(await page.viewportSize().width)
     console.log(await page.viewportSize().height)

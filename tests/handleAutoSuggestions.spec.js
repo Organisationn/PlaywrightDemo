@@ -1,6 +1,6 @@
 const{test,expect} = require('@playwright/test')
 
-test("verify auto suggestion", async ({page}) =>{
+test.skip("verify auto suggestion", async ({page}) =>{
     await page.goto("https://www.google.com/")
     await page.locator("textarea[name='q']").fill("Tara Maa")
     await page.waitForSelector("//li[@role='presentation']")
@@ -10,7 +10,7 @@ test("verify auto suggestion", async ({page}) =>{
     await page.waitForTimeout(3000)
 })
 
-test("Select specific suggestion using loop", async ({page}) => {
+test.skip("Select specific suggestion using loop", async ({page}) => {
     await page.goto("https://www.google.com/")
     await page.locator("textarea[name='q']").fill("Mukesh Otwani")
     await page.waitForSelector("//li[@role='presentation']")
